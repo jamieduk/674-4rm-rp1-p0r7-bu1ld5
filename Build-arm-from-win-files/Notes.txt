@@ -1,0 +1,4 @@
+If you prefer to build your own arm build instead of using my build you can edit this script and run it!
+
+
+
